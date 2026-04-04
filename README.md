@@ -242,3 +242,6 @@ it to MITRE ATT&CK T1190 (Exploit Public-Facing Application).
 
 **Nasalifya Simbeye** · Lusaka, Zambia
 nasalifya@outlook.com · [LinkedIn](https://linkedin.com/in/nasalifyasimbeye)
+
+## 🔗 Also See
+- [NAegisQ — Quantum-Resistant Banking Framework](https://github.com/nasalifya/naegisq)
