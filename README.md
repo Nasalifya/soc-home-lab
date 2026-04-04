@@ -241,4 +241,4 @@ it to MITRE ATT&CK T1190 (Exploit Public-Facing Application).
 ## 📫 Contact
 
 **Nasalifya Simbeye** · Lusaka, Zambia
-nasalifya@outlook.com · [LinkedIn](https://linkedin.com/in/nasalifya-simbeye)
+nasalifya@outlook.com · [LinkedIn](https://linkedin.com/in/nasalifyasimbeye)
